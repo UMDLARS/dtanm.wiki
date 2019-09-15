@@ -5,6 +5,7 @@ attack.tar.gz
  |_ cmd_args
  |_ stdin
  |_ env
- |_ Other files and directories required for the attack
+ |_ files/
+     |_ Other files and directories required for the attack
 ```
  
